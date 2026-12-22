@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# Окружение и локальные секреты
+.env
+.env.*
+!.env.example
+
+# Данные портала (БД, секретный ключ, временные файлы, скриншоты)
+data/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite3
+
+# IDE / ОС
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

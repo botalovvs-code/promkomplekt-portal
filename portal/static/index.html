@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0e1b2c">
+  <title>ПромКомплект — B2B-портал оптовых поставок</title>
+  <meta name="description" content="B2B-портал оптовых поставок промышленных комплектующих: персональные цены, остатки из 1С, заказ и счёт онлайн.">
+  <link rel="icon" type="image/svg+xml" href="/static/favicon.svg">
+  <link rel="preload" href="/static/fonts/golos-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/static/fonts/golos-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/static/css/app.css">
+  <link rel="stylesheet" href="/static/css/client.css">
+  <link rel="stylesheet" href="/static/css/admin.css">
+</head>
+<body>
+  <div id="app">
+    <div class="boot-splash">
+      <div class="boot-logo">
+        <svg viewBox="0 0 40 40" width="44" height="44" aria-hidden="true">
+          <rect width="40" height="40" rx="11" fill="#2b63e8"/>
+          <path d="M20 7.2 30.4 13.2v12L20 31.2 9.6 25.2v-12L20 7.2Z" fill="none" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"/>
+          <circle cx="20" cy="19.2" r="4" fill="#ffb547"/>
+        </svg>
+        <span>ПромКомплект</span>
+      </div>
+      <div class="boot-text">Загружаем портал…</div>
+    </div>
+  </div>
+  <div id="toasts" class="toast-stack" aria-live="polite" aria-atomic="false"></div>
+  <noscript>
+    <div style="padding:32px;font-family:sans-serif">Для работы портала включите JavaScript в браузере.</div>
+  </noscript>
+  <script type="module" src="/static/js/app.js"></script>
+</body>
+</html>
