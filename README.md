@@ -259,7 +259,8 @@ tests/test_portal.py           Автотесты API, бизнес-логики
 - `railway.json` задаёт healthcheck `/api/health` и перезапуск при сбое.
 - Постоянное хранилище — Railway volume, смонтированный в `/data`; переменная `PORTAL_DATA_DIR=/data` хранит там SQLite (`portal.db`) и `secret.key`. Данные переживают передеплой.
 - Переменные сервиса: `PORT=8080`, `HOST=0.0.0.0`, `PORTAL_DATA_DIR=/data`, `SECRET_KEY`, `PORTAL_DEMO=1`, `SEED_ON_FIRST_RUN=1`, `ONEC_MODE=mock`, `SCHEDULER_ENABLED=1`, `SESSION_COOKIE_SECURE=1`.
-- Деплой автоматический: push в `main` репозитория `botalovvs-code/promkomplekt-portal` запускает сборку и выкладку. Ручной вариант: `railway up --service promkomplekt-portal`.
+- Деплой из текущей папки: `railway up --service promkomplekt-portal`; повторная выкладка последнего коммита из GitHub: `railway redeploy --from-source --service promkomplekt-portal`.
+- Для автоматического деплоя по push подключите репозиторий к Railway GitHub App с доступом к `botalovvs-code/promkomplekt-portal` и включите deployment trigger для ветки `main`.
 
 ## Ограничения первой версии
 
